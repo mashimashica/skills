@@ -1,7 +1,5 @@
 # Minimal Process Description template
 
-[Japanese translation](locales/ja/SKILL-template.md)
-
 ```markdown
 ---
 name: <lowercase-hyphen-name>

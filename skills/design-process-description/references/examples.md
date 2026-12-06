@@ -1,7 +1,5 @@
 # Examples and review cases
 
-[Japanese translation](locales/ja/examples.md)
-
 These fictional cases illustrate the [Framework](process-framework.md); they introduce no additional requirements. Start with the [minimal template](SKILL-template.md), and add only details whose absence would change understanding, application, or evaluation.
 
 ## 1. Only the required core

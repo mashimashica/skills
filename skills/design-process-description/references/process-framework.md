@@ -1,7 +1,5 @@
 # Process Framework
 
-[Japanese translation](locales/ja/process-framework.md)
-
 > “Or, paraphrasing, pragmatism identifies meaning with formation of a habit,
 > or way of acting having the greatest generality possible, or the widest range
 > of application to particulars.”
