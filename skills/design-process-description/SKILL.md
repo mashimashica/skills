@@ -65,4 +65,3 @@ Changes must remain within the user's request and applicable environment conditi
 ## Resources
 
 - [Minimal template](references/SKILL-template.md): use when drafting an Agent Skill.
-- [Examples and review cases](references/examples.md): consult relevant cases when checking success conditions, choosing work detail, describing shared information or views, or evaluating incomplete evidence.
